@@ -11,10 +11,10 @@ pub enum TaskStatus {
 
 #[derive(Debug, PartialEq, Eq, Clone, Serialize, Deserialize)]
 pub struct Task {
-    pub id: u64,
-    pub title: String,
-    pub description: Option<String>,
-    pub status: TaskStatus,
+    id: u64,
+    title: String,
+    description: Option<String>,
+    status: TaskStatus,
 }
 
 impl Task {
