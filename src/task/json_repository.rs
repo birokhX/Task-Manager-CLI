@@ -8,14 +8,6 @@ use crate::task::{
 pub struct JsonTaskRepository {
     path: PathBuf,
 }
-// impl TaskRepository for JsonTaskRepository {
-//     fn insert(&mut self, task: Task) -> Result<(), RepositoryError> {
-//         let tasks = self.read_tasks()?;
-//         let id = task.id();
-
-//         Ok(())
-//     }
-// }
 impl JsonTaskRepository {
     pub fn new(path: impl Into<PathBuf>) -> Self {
         Self { path: path.into() }
